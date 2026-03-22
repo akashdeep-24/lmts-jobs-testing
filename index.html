@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMT Jobs | Job Portal & Preparation Hub</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <meta name="description" content="A comprehensive job portal and preparation platform for DSA, Aptitude, Technical and HR rounds.">
+</head>
+<body class="dark-theme">
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">LMT <span>Jobs</span></a>
+            <ul class="nav-links">
+                <li><a href="#job-portal" class="nav-link">Jobs</a></li>
+                <li><a href="#prep-hub" class="nav-link">Preparation</a></li>
+                <li><a href="#companies" class="nav-link">Companies</a></li>
+                <li><a href="#dsa-roadmap" class="nav-link">DSA Roadmap</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn btn-secondary" style="margin-right: 10px; padding: 8px 15px;">🌓 Mode</button>
+                <button class="btn btn-primary">Login / Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <!-- Views will be dynamically loaded here by router.js -->
+        <section id="home" class="view active">
+            <div class="hero">
+                <h1>Launch Your <span>Career</span> with LMT</h1>
+                <p>All-in-one platform for job seekers. Find jobs, prepare for interviews, and master DSA.</p>
+                <div class="hero-btns">
+                    <a href="#job-portal" class="btn btn-primary">Explore Jobs</a>
+                    <a href="#prep-hub" class="btn btn-secondary">Start Preparing</a>
+                </div>
+            </div>
+            
+            <div class="featured-sections">
+                <div class="feature-card" onclick="window.location.hash='#job-portal'">
+                    <div class="icon">💼</div>
+                    <h3>Job Portal</h3>
+                    <p>Curated tech opportunities from top companies.</p>
+                </div>
+                <div class="feature-card" onclick="window.location.hash='#prep-hub'">
+                    <div class="icon">📚</div>
+                    <h3>Preparation Hub</h3>
+                    <p>Aptitude, HR, Technical notes & more.</p>
+                </div>
+                <div class="feature-card" onclick="window.location.hash='#dsa-roadmap'">
+                    <div class="icon">🚀</div>
+                    <h3>DSA Master-sheet</h3>
+                    <p>Topic-wise problems and solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Placeholder sections for initial layout, logic will fill these -->
+        <section id="job-portal" class="view"></section>
+        <section id="prep-hub" class="view"></section>
+        <section id="companies" class="view"></section>
+        <section id="dsa-roadmap" class="view"></section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Tensor Zodiac. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* Job Card Styling */
+.job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.job-card {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transition-smooth);
+}
+
+.job-card:hover {
+    border-color: var(--primary-color);
+    transform: translateX(10px);
+}
+
+.job-info h3 {
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.job-info .company {
+    font-weight: 500;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.job-details {
+    display: flex;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.job-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Preparation Cards Grid */
+.prep-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.prep-card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    transition: var(--transition-smooth);
+}
+
+.prep-card:hover {
+    border-bottom: 4px solid var(--secondary-color);
+}
+
+.prep-card h3 {
+    font-size: 1.4rem;
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.prep-content {
+    margin-top: 20px;
+}
+
+.prep-item {
+    padding: 12px 15px;
+    background: var(--glass-bg);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 3px solid transparent;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    display: flex;
+    justify-content: space-between;
+}
+
+.prep-item:hover {
+    border-left-color: var(--secondary-color);
+    background: rgba(139, 92, 246, 0.1);
+}
+
+/* Roadmap Grid (DSA Table) */
+.roadmap-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.roadmap-table th, .roadmap-table td {
+    padding: 18px 25px;
+    text-align: left;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.roadmap-table th {
+    background: rgba(59, 130, 246, 0.1);
+    color: var(--primary-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.roadmap-table tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.tag {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tag-easy { background: #059669; color: #fff; }
+.tag-medium { background: #d97706; color: #fff; }
+.tag-hard { background: #dc2626; color: #fff; }
+
+.status-incomplete { color: var(--text-secondary); }
+.status-complete { color: #10b981; }
